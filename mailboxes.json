@@ -42,6 +42,22 @@
       "password_encrypted": "{\"v\":1,\"iv\":\"4d6L44v7Dzg/qBdw\",\"data\":\"aHsAnEbyg/B/DDANcpqhHtn9jROJUmEWUfmp\"}",
       "created_at": "2026-11-26T16:24:02.350Z",
       "updated_at": "2026-11-26T16:25:17.426Z"
+    },
+    {
+      "id": "7a54ada3-e8f4-4038-97ef-353e1f99bd28",
+      "provider": "gmail",
+      "host": "imap.gmail.com",
+      "port": 993,
+      "security": "tls",
+      "username": "webserviciocodigos@gmail.com",
+      "auth": "password",
+      "email": "webserviciocodigos@gmail.com",
+      "name": "webservicio",
+      "folder": "",
+      "active": 1,
+      "password_encrypted": "{\"v\":1,\"iv\":\"7RzhvChqHwqCIYlL\",\"data\":\"0ahk6iKasRRIlSSqxeqvhKViFEUZtbXunwyyzOOi59I=\"}",
+      "created_at": "2026-12-28T15:44:31.650Z",
+      "updated_at": "2026-12-28T15:44:31.650Z"
     }
   ]
 }
